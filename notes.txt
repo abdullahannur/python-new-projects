@@ -1,1 +1,2 @@
-Hello, this is my first saved note.
+Hello, this is my first saved note.This is my second note in notes.txt file 
+this is a line using config from the main python page
