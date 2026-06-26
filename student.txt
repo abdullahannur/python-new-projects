@@ -1,0 +1,3 @@
+Name: osama 
+Score: 67 
+Grade: B 
